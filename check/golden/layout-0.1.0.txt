@@ -1,0 +1,52 @@
+0 in v1 | In | range 0.0000..1.0000 step 0.0000 | default 0.7200
+1 stage1Time v1 | Stage 1 Time | range 0.0000..1.0000 step 0.0000 | default 0.4515
+2 stage1Sync v1 | Stage 1 Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+3 size v1 | Size | range 0.0000..1.0000 step 0.0000 | default 0.4670
+4 sizeSync v1 | Size Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+5 uneven v1 | Uneven | range 0.0000..1.0000 step 0.0000 | default 0.2500
+6 feedback v1 | Feedback | range 0.0000..1.5000 step 0.0000 | default 0.6000
+7 feedbackFrom v1 | Feedback from | range 0.0000..9.0000 step 1.0000 | default 5.0000 | choices Stage 1;Stage 2;Stage 3;Stage 4;Stage 5;Stage 6;Stage 7;Stage 8;Stage 9;All
+8 damp v1 | Damp | range 0.0000..1.0000 step 0.0000 | default 0.6000
+9 keepGoing v1 | Keep going | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+10 breakdown v1 | Breakdown | range 0.0000..1.0000 step 0.0000 | default 0.1200
+11 movedBy v1 | Moved by | range 0.0000..2.0000 step 1.0000 | default 1.0000 | choices Off;LFO;Follower
+12 move v1 | Move | range -2.0000..2.0000 step 0.0000 | default 0.3000
+13 lag v1 | Lag | range 0.0000..1.0000 step 0.0000 | default 0.4990
+14 lfoRate v1 | LFO Rate | range 0.0000..1.0000 step 0.0000 | default 0.3563
+15 lfoShape v1 | LFO Shape | range 0.0000..6.0000 step 1.0000 | default 6.0000 | choices Sine;Triangle;Saw up;Saw down;Square;Random steps;Random smooth
+16 lfoSync v1 | LFO Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+17 followGain v1 | Follower Gain | range 0.0000..1.0000 step 0.0000 | default 0.5000
+18 followSpeed v1 | Follower Speed | range 0.0000..1.0000 step 0.0000 | default 0.4824
+19 swell v1 | Swell | range -1.0000..1.0000 step 0.0000 | default 0.0000
+20 width v1 | Width | range 0.0000..1.0000 step 0.0000 | default 1.0000
+21 mix v1 | Mix | range 0.0000..1.0000 step 0.0000 | default 0.4500
+22 out v1 | Out | range 0.0000..1.0000 step 0.0000 | default 0.7200
+23 s1Heard v1 | Stage 1 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+24 s1Level v1 | Stage 1 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+25 s1Pan v1 | Stage 1 Pan | range -1.0000..1.0000 step 0.0000 | default 0.0000
+26 s2Heard v1 | Stage 2 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+27 s2Level v1 | Stage 2 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+28 s2Pan v1 | Stage 2 Pan | range -1.0000..1.0000 step 0.0000 | default 0.4200
+29 s3Heard v1 | Stage 3 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+30 s3Level v1 | Stage 3 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+31 s3Pan v1 | Stage 3 Pan | range -1.0000..1.0000 step 0.0000 | default -0.4800
+32 s4Heard v1 | Stage 4 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+33 s4Level v1 | Stage 4 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+34 s4Pan v1 | Stage 4 Pan | range -1.0000..1.0000 step 0.0000 | default 0.5400
+35 s5Heard v1 | Stage 5 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+36 s5Level v1 | Stage 5 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+37 s5Pan v1 | Stage 5 Pan | range -1.0000..1.0000 step 0.0000 | default -0.6000
+38 s6Heard v1 | Stage 6 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+39 s6Level v1 | Stage 6 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+40 s6Pan v1 | Stage 6 Pan | range -1.0000..1.0000 step 0.0000 | default 0.6600
+41 s7Heard v1 | Stage 7 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+42 s7Level v1 | Stage 7 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+43 s7Pan v1 | Stage 7 Pan | range -1.0000..1.0000 step 0.0000 | default -0.7200
+44 s8Heard v1 | Stage 8 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+45 s8Level v1 | Stage 8 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+46 s8Pan v1 | Stage 8 Pan | range -1.0000..1.0000 step 0.0000 | default 0.7800
+47 s9Heard v1 | Stage 9 Heard | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+48 s9Level v1 | Stage 9 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+49 s9Pan v1 | Stage 9 Pan | range -1.0000..1.0000 step 0.0000 | default -0.8400
+50 resonance v1 | Resonance | range 0.0000..1.0000 step 0.0000 | default 0.0000
+51 tune v1 | Tune | range 0.0000..1.0000 step 0.0000 | default 0.3680
