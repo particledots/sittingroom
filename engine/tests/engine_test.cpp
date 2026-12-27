@@ -281,11 +281,16 @@ static void testStages()
     for (double t : { 0.026, 0.084, 0.3, 0.568 })
     {
         auto p = plain (8); p.first = setFirst (std::max (0.03, t)); p.size = setSize (t);
-        const V in = sine (48000.0, 9.0 * t + 1.7, 500.0, 0.2f);
-        const auto o = once (p, 48000.0, in);
-        const auto from = (std::size_t) ((9.0 * t + 0.5) * 48000.0);
-        const double tone = amplitudeAt (o.l, from, o.l.size(), 500.0, 48000.0), whole = rms (o.l, from);
-        grain[n++] = 10.0 * std::log10 (std::max (1.0e-9, whole * whole / (0.5 * tone * tone) - 1.0));
+        double noiseToo = 0.0, toneOnly = 0.0;                                                             // over seven tones: the grain of one alone is a matter of luck
+        for (double f : { 170.0, 260.0, 390.0, 500.0, 730.0, 1100.0, 1700.0 })
+        {
+            const V in = sine (48000.0, 9.0 * t + 1.7, f, 0.2f);
+            const auto o = once (p, 48000.0, in);
+            const auto from = (std::size_t) ((9.0 * t + 0.5) * 48000.0);
+            const double tone = amplitudeAt (o.l, from, o.l.size(), f, 48000.0), whole = rms (o.l, from);
+            noiseToo += whole * whole; toneOnly += 0.5 * tone * tone;
+        }
+        grain[n++] = 10.0 * std::log10 (std::max (1.0e-9, noiseToo / toneOnly - 1.0));
     }
     CHECK (grain[0] < -28.0 && grain[1] < -28.0 && grain[2] > grain[1] && grain[3] > grain[2] + 3.0 && grain[3] < -10.0, "the ninth stage at 26, 84, 300, 568 ms a stage: grain %.1f, %.1f, %.1f, %.1f dB", grain[0], grain[1], grain[2], grain[3]);
     std::printf ("chip: grain after nine stages at 26, 84, 300, 568 ms each: %.1f, %.1f, %.1f, %.1f dB below the sound\n", grain[0], grain[1], grain[2], grain[3]);
