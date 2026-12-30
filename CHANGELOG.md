@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — milestone 1 of 1, finished (tested in Logic, reported 2026-12-29: works, sounds great)
+## 0.1.0 — milestone 1 of 1, finished (tested in Logic on both Macs, reported 2026-12-29: works, sounds great)
 
 - First build. AU (`aufx` / `Sitr` / `Pdot`) and VST3, universal binary (Apple Silicon and Intel), macOS 11 or newer, ad-hoc
   signed. In Logic: Audio Units > particledots > Sitting Room.

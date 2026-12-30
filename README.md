@@ -9,7 +9,7 @@ to understand how it behaves.
 In Logic: **Audio Units > particledots > Sitting Room** (an audio effect: put it in an Audio FX slot, mono, mono to stereo, or
 stereo).
 
-Status: **finished. 0.1.0 (milestone 1 of 1) tested in Logic: works, sounds great** (reported 2026-12-29).
+Status: **finished. 0.1.0 (milestone 1 of 1) tested in Logic on both Macs: works, sounds great** (reported 2026-12-29).
 
 ## Installing
 
@@ -177,4 +177,4 @@ Fonts: Space Grotesk and Marcellus (SIL Open Font License, licences in `plugin/F
 
 ## Test results
 
-**Milestone 1 (0.1.0)**: tested in Logic by Bryn, reported 2026-12-29 (Mac not named): "tested sounds great".
+**Milestone 1 (0.1.0)**: tested in Logic by Bryn on both Macs (M4 Mac mini and Intel Mac), reported 2026-12-29: "tested sounds great".
